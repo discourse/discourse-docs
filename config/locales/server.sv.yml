@@ -10,4 +10,7 @@ sv:
     docs_categories: "En lista över kategorietiketter som ska vara med i Docs"
     docs_tags: "En lista över taggar som ska vara med i Docs"
     docs_add_solved_filter: "Lägger till ett filter för lösta ämnen – kräver att Discourse Solved har installerats och aktiverats"
+    show_tags_by_group: "Organisera taggar med etikettgrupper. Skapa grupper för att kategorisera relaterade taggar."
+    docs_tag_groups: "Etikettgrupper för att gruppera taggar."
     docs_add_to_top_menu: "Lägger till en länk i toppmenyn som leder till Docs-vyn"
+    docs_add_search_menu_tip: "Lägger till tipset \"in:docs\" bland sökmenyns slumpmässiga tips"
