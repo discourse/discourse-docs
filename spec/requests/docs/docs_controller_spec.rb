@@ -92,7 +92,7 @@ describe Docs::DocsController do
           expect(topics.size).to eq(1)
         end
 
-        it "properlies filter with more than two tags" do
+        it "properly filters with more than two tags" do
           get "/#{GlobalSetting.docs_path}.json?tags=test%7ctest2%7ctest3"
 
           expect(response.status).to eq(200)
@@ -276,7 +276,7 @@ describe Docs::DocsController do
           Fabricate(:post, topic: topic, raw: "I also eat bananas")
         end
 
-        it "correctlies filter topics" do
+        it "correctly filters topics" do
           get "/#{GlobalSetting.docs_path}.json?search=banana"
 
           expect(response.status).to eq(200)
@@ -303,7 +303,7 @@ describe Docs::DocsController do
       context "when getting topic first post contents" do
         let!(:non_ke_topic) { Fabricate(:topic) }
 
-        it "correctlies grab the topic" do
+        it "correctly grabs the topic" do
           get "/#{GlobalSetting.docs_path}.json?topic=#{topic.id}"
 
           expect(response.parsed_body["topic"]["id"]).to eq(topic.id)
